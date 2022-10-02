@@ -1,0 +1,88 @@
+<!-- <div class="container banner">
+    <div class="content">
+        <h1 class="md-7 sm-7 lg-7">CONTACT US <i class="bi bi-person-square"></i></h1>
+        <div class="row">
+            <form [formGroup]="contact">
+                <div class="row">
+                    <div class="row">
+                        <div class=" col-sm-5 col-md-5 col-lg-5">
+                            <div class="form-group">
+                                 <app-try-commp placeholder="CUSTOM COMPONENT"></app-try-commp>
+                                <label for="">Name :</label>
+                                <input type="text" class="form-control" placeholder="ENTER YOUR NAME" formControlName="name">
+                                <span style="color:red;" *ngIf="name && name.invalid && name.touched ">this field is required !!!!!</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-5">
+                            <div class="form-group">
+                                <label for="">Email :</label>
+                                <input type="email" class="form-control" placeholder="ENTER YOUR EMAIL" formControlName="email">
+                                <span style="color:red;" *ngIf="email && email.invalid && email.touched ">this field is required !!!!!</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-5">
+                            <div class="form-group">
+                                <label for="">Phone :</label>
+                                <input type="text" class="form-control" placeholder="ENTER YOUR PHONE NO" formControlName="phone">
+                                <span style="color:red;" *ngIf="phone && phone.invalid && phone.touched ">this field is required !!!!!</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-5">
+                            <div class="form-group">
+                                <label for="">Message :</label>
+                                <textarea class="form-control" placeholder="ENTER YOUR MESSAGE" name="" id="" cols="30" rows="5" formControlName="message"></textarea>
+                                 <input type="text" class="form-control" placeholder="ENTER YOUR MESSAGE">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button (click)="send()" [disabled]="contact.invalid" class="btn btn-primary">SEND</button>
+            </form>
+        </div>
+    </div>
+</div> -->
+
+
+<div class="container-fluid banner">
+    <div class="row">
+        <div class="col-md-3"></div>
+        <div class="col-md-6">
+            <div class="card  fade-in-down">
+                <div class="card-header">
+                    <h1 class="text-center">CONTACT US <i class="bi bi-person-square"></i></h1>
+                </div>
+                <form action="">
+                    <div class="card-body">
+                        <div class="form-group">
+                            <label for="" class="name">Name</label>
+                            <input type="text" class="form-control" placeholder="ENTER YOUR NAME">
+                        </div>
+                        <div class="form-group">
+                            <label for="" class="email">Email</label>
+                            <input type="email" class="form-control" placeholder="ENTER YOUR EMAIL">
+                        </div>
+                        <div class="form-group">
+                            <label for="" class="phone">Phone</label>
+                            <input type="Phone" class="form-control" placeholder="ENTER YOUR PHONE NO.">
+                        </div>
+                        <div class="form-group">
+                            <label for="" class="message">Message</label>
+                            <textarea class="form-control" name="" id="" cols="30" rows="5" placeholder="ENTER YOUR MESSAGE"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <a class="btn btn-primary form-control " routerLink="home">Submit</a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="col-md-3"></div>
+    </div>
+
+</div>

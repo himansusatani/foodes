@@ -1,0 +1,37 @@
+import { NgModule } from '@angular/core';
+import { RouterModule, Routes } from '@angular/router';
+import { AboutComponent } from './pages/about/about.component';
+import { ContactComponent } from './pages/contact/contact.component';
+import { HomeComponent } from './pages/home/home.component';
+import { LoginComponent } from './pages/login/login.component';
+import { MenuComponent } from './pages/menu/menu.component';
+import { MenupageComponent } from './pages/menupage/menupage.component';
+
+import { OrderSuccessfullyComponent } from './commp/order-successfully/order-successfully.component';
+import { TryCommpComponent  } from './commp/try-commp/try-commp.component';
+import { AuthGuard } from './auth/auth.guard';
+import { RegisterComponent } from './pages/register/register.component';
+import { AllmenuComponent } from './pages/allmenu/allmenu.component';
+import { VegComponent } from './pages/veg/veg.component';
+import { NonvegComponent } from './pages/nonveg/nonveg.component';
+const routes: Routes = [
+  {path:'', redirectTo:"login",pathMatch:"full"},
+  {path:'login', component:LoginComponent},
+  {path:'home', canActivate:[AuthGuard],  component:HomeComponent},
+  {path:'menu',canActivate:[AuthGuard], component:MenuComponent},
+  {path:'allmenu',canActivate:[AuthGuard],component:AllmenuComponent},
+  {path:'about',canActivate:[AuthGuard], component:AboutComponent},
+  {path:'contact',canActivate:[AuthGuard], component:ContactComponent},
+  {path:'menu/:id',canActivate:[AuthGuard], component:MenupageComponent},
+  {path:'order-success',canActivate:[AuthGuard], component:OrderSuccessfullyComponent},
+  {path:'veg',component:VegComponent},
+  {path:'nonveg',component:NonvegComponent},
+  {path: 'try-comp' ,canActivate:[AuthGuard], component:TryCommpComponent},
+  {path:'register',component:RegisterComponent}
+];
+
+@NgModule({
+  imports: [RouterModule.forRoot(routes)],
+  exports: [RouterModule]
+})
+export class AppRoutingModule { }

@@ -1,0 +1,54 @@
+/* .banner {
+    background-image: url(../../../assets/images/black.jpg);
+    background-position: center top;
+    height: 100vh;
+    background-size: cover;
+ } */
+
+.heading {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: rgb(148, 82, 82);
+}
+
+.pera {
+    font-family: cursive;
+    font-size: large;
+}
+
+.img {
+    border-radius: 10px;
+}
+
+.img {
+    overflow: hidden;
+}
+
+.img {
+    transition: all 1.5s ease;
+}
+
+.img:hover {
+    transform: scale(1.1);
+}
+
+.btn-learnmore {
+    background-color: rgb(148, 82, 82);
+}
+
+.btn:hover {
+    background-color: azure;
+}
+
+div h4:hover {
+    text-decoration: underline;
+}
+
+.btn-btn {
+    font-weight: 700;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    border: 2px;
+}
+
+.btn-btn:hover {
+    background-color: rgb(148, 82, 82);
+}

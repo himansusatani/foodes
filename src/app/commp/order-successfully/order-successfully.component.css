@@ -1,0 +1,45 @@
+.banner {
+    background-image: url(../../../assets/images/order-success.jpg);
+    background-position: center top;
+    height: 100vh;
+    background-size: cover;
+}
+
+.highlight {
+    color: var(--primary-color);
+    font-weight: bold;
+    font-style: italic;
+    text-decoration: underline;
+}
+
+.content a {
+    text-decoration: none;
+    background-color: white;
+    color: var(--primary-color);
+    padding: 15px 20px;
+    border-radius: 5px;
+}
+
+.content a:hover {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.content {
+    top: 30%;
+    left: 25%;
+    position: absolute;
+}
+
+.content h1 {
+    color: rgb(255, 254, 254);
+    font-size: 60px;
+    font-weight: bold;
+    /* top: 30%;
+    left: 20%;
+    position: absolute; */
+}
+
+.title {
+    color: var(--primary-color);
+}

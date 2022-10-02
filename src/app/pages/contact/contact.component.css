@@ -1,0 +1,67 @@
+.banner {
+    background-image: url(../../../assets/images/contactus.jpg);
+    background-position: center top;
+    background-size: cover;
+    height: 600px;
+    /* opacity: 200px; */
+}
+
+.content {
+    top: 15%;
+    left: 40%;
+    position: absolute;
+}
+
+.content h1 {
+    color: black;
+    font-size: 50px;
+    font-weight: bold;
+}
+
+.content h1:hover {
+    /* background-color: var(--primary-color); */
+    color: white;
+}
+
+.btn {
+    border: 2px solid black;
+    border-radius: 5px;
+    margin: 5px;
+    float: center;
+    padding-left: 50px;
+    padding-right: 50px;
+}
+
+.btn {
+    margin-top: 10px;
+}
+
+.name {
+    font-weight: bold;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.email {
+    font-weight: bold;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.phone {
+    font-weight: bold;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.message {
+    font-weight: bold;
+    font-size: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    margin-top: 25px;
+    padding-top: 20px;
+    background-color: rgba(240, 255, 255, 0);
+}

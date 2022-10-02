@@ -1,0 +1,16 @@
+<div class="container mt-5  mb-5">
+    <app-search (searchTextChanged)="onSearchTextEnterd($event)"></app-search>
+    <div class="row">
+        <div class="col-lg-4" *ngFor="let fd of fooddata">
+            <div class="foodbox" *ngIf="searchText === '' || fd.foodName.toLowerCase().includes(searchText)">
+                <div class="foodbox mt-3 mb-3 ">
+                    <img src="{{fd.foodImg}} " alt=" ">
+                    <h1>{{fd.foodName}}</h1>
+                    <p>{{fd.foodDetails}}</p>
+                    <p>{{fd.foodPrice | currency:'INR'}}</p>
+                    <a class="buybtn " [routerLink]="[ '/menu',fd.id] ">BUY NOW  <i class="bi bi-bag-fill "></i></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <a class="buybtn " routerLink="/home ">CANCLE</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

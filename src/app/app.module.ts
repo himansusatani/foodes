@@ -1,0 +1,64 @@
+import { NgModule } from '@angular/core';
+import { BrowserModule } from '@angular/platform-browser';
+import { FormsModule } from '@angular/forms';
+import { HttpClientModule } from '@angular/common/http';
+import { AppRoutingModule } from './app-routing.module';
+import { AppComponent } from './app.component';
+import { NavbarComponent } from './sharepage/navbar/navbar.component';
+import { FooterComponent } from './sharepage/footer/footer.component';
+import { HomeComponent } from './pages/home/home.component';
+import { MenuComponent } from './pages/menu/menu.component';
+import { AboutComponent } from './pages/about/about.component';
+import { ContactComponent } from './pages/contact/contact.component';
+import { MenupageComponent } from './pages/menupage/menupage.component';
+import { LoginComponent } from './pages/login/login.component';
+import { TryCommpComponent } from './commp/try-commp/try-commp.component';
+import { ReactiveFormsModule } from '@angular/forms';
+import { FeedbackComponent } from './pages/feedback/feedback.component';
+import { SearchComponent } from './commp/search/search.component';
+import { OrderSuccessfullyComponent } from './commp/order-successfully/order-successfully.component';
+import { LogoutComponent } from './pages/logout/logout.component';
+import { TestingComponent } from './commp/testing/testing.component';
+import { RegisterComponent } from './pages/register/register.component';
+import { AllmenuComponent } from './pages/allmenu/allmenu.component';
+import { VegComponent } from './pages/veg/veg.component';
+import { NonvegComponent } from './pages/nonveg/nonveg.component';
+ 
+
+@NgModule({
+  declarations: [
+    AppComponent,
+    NavbarComponent,
+    FooterComponent,
+    HomeComponent,
+    MenuComponent,
+    AboutComponent,
+    ContactComponent,
+    MenupageComponent,
+    LoginComponent,
+   
+    TryCommpComponent,
+    FeedbackComponent,
+    SearchComponent,
+    OrderSuccessfullyComponent,
+    LogoutComponent,
+    LoginComponent,
+    TestingComponent,
+    RegisterComponent,
+    AllmenuComponent,
+    VegComponent,
+    NonvegComponent,
+  ],
+  imports: [
+    BrowserModule,
+    FormsModule,
+    AppRoutingModule,
+    ReactiveFormsModule,
+    HttpClientModule,
+    
+ 
+  ],
+  providers: [],
+  bootstrap: [AppComponent]
+})
+export class AppModule { }

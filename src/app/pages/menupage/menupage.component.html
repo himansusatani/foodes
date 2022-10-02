@@ -1,0 +1,68 @@
+<!-- <div class="container mt-5 mb-5">
+    <div class="row">
+        <div class="col-lg-6" *ngIf="menuData">
+            <a routerLink="/menu" class="btn btn-sm btn-dark mb-3">Back</a>
+            <img src="{{menuData[0].foodImg}}" width="100%" alt="">
+            <h1 class="mt-3">{{menuData[0].foodName}}</h1>
+            <p>{{menuData[0].foodDetails}}</p>
+            <p>{{menuData[0].foodPrice | currency:'INR'}}</p>
+        </div>
+        <div class="col-lg-6 col-lg-12">
+            <h1>Enter Your Details</h1>
+            <form action="">
+                <input type="text" class="form-control" placeholder="ENTER YOUR FULL NAME">
+                <input type="text" class="form-control" placeholder="ENTER YOUR MOBILE NUMBER">
+                <textarea name="" id="" cols="20" rows="10" class="form-control" placeholder="ENTER YOUR ADDRESS"></textarea>
+                <button class="btn btn-md btn-dark mt-3">Place Order</button>
+            </form>
+        </div>
+    </div>
+</div> -->
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <div *ngIf="menuData">
+                        <div class="form-group">
+                            <a class="btn btn-dark ms-4 " routerLink="/menu"><i class="bi bi-arrow-bar-left"></i>  Back</a>
+                        </div>
+                        <!-- <a routerLink="/menu" class="btn btn-sm btn-dark mb-3">Back</a> -->
+                        <img src="{{menuData[0].foodImg}}" width="100%" alt="">
+                        <h1 class="mt-3">{{menuData[0].foodName}}</h1>
+                        <p>{{menuData[0].foodDetails}}</p>
+                        <p>{{menuData[0].foodPrice | currency:'INR'}}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header">
+                    <h1 class="text-center">Enter Your Details</h1>
+                </div>
+                <form action="">
+                    <div class="card-body">
+                        <div class="form-group">
+                            <label for="" class="name">Name</label>
+                            <input type="text" class="form-control" placeholder="ENTER YOUR FULL NAME">
+                        </div>
+                        <div class="form-group">
+                            <label for="" class="mobile">Moblie No.</label>
+                            <input type="text" class="form-control" placeholder="ENTER YOUR MOBLIE NO.">
+                        </div>
+                        <div class="form-group">
+                            <label for="" class="address">Address</label>
+                            <textarea class="form-control" name="" id="" cols="30" rows="5" placeholder="ENTER YOUR ADDRESS"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <a class="btn btn-primary form-control " routerLink="/order-success">Submit</a>
+                        </div>
+
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
