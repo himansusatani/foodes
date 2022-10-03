@@ -14,6 +14,7 @@ import { RegisterComponent } from './pages/register/register.component';
 import { AllmenuComponent } from './pages/allmenu/allmenu.component';
 import { VegComponent } from './pages/veg/veg.component';
 import { NonvegComponent } from './pages/nonveg/nonveg.component';
+import { PaymentComponent } from './pages/payment/payment.component';
 const routes: Routes = [
   {path:'', redirectTo:"login",pathMatch:"full"},
   {path:'login', component:LoginComponent},
@@ -27,7 +28,8 @@ const routes: Routes = [
   {path:'veg',component:VegComponent},
   {path:'nonveg',component:NonvegComponent},
   {path: 'try-comp' ,canActivate:[AuthGuard], component:TryCommpComponent},
-  {path:'register',component:RegisterComponent}
+  {path:'register',component:RegisterComponent},
+  {path:'payment',component:PaymentComponent}
 ];
 
 @NgModule({

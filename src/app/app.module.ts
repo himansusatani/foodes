@@ -23,6 +23,7 @@ import { RegisterComponent } from './pages/register/register.component';
 import { AllmenuComponent } from './pages/allmenu/allmenu.component';
 import { VegComponent } from './pages/veg/veg.component';
 import { NonvegComponent } from './pages/nonveg/nonveg.component';
+import { PaymentComponent } from './pages/payment/payment.component';
  
 
 @NgModule({
@@ -48,6 +49,7 @@ import { NonvegComponent } from './pages/nonveg/nonveg.component';
     AllmenuComponent,
     VegComponent,
     NonvegComponent,
+    PaymentComponent,
   ],
   imports: [
     BrowserModule,

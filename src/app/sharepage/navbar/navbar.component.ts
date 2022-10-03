@@ -17,6 +17,7 @@ export class NavbarComponent implements OnInit {
     localStorage.removeItem('userData');
     localStorage.removeItem('username');
     localStorage.removeItem('token');
+    alert ("LogOut SuccessFully ............!");
     this.route.navigate(['/login']);
   }
 

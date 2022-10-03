@@ -18,6 +18,7 @@ export class MenupageComponent implements OnInit {
   getMenuId:any;
   menuData:any;
   ngOnInit(): void {
+    //default food
     this.getMenuId=this.param.snapshot.paramMap.get('id');
     console.log(this.getMenuId,'getmenu');
     if(this.getMenuId)
@@ -29,6 +30,10 @@ export class MenupageComponent implements OnInit {
     }
 
 
+    //veg food 
+   
+
+    //non veg food
     this.getMenuId=this.param.snapshot.paramMap.get('id');
     console.log(this.getMenuId,'getmenu');
     if(this.getMenuId)
@@ -36,7 +41,6 @@ export class MenupageComponent implements OnInit {
       this.menuData=this.nonveg.fooddeatails.filter((value)=>{
         return value.id == this.getMenuId;
       });
-      console.log(this.menuData,'menuData>>');
     }
 
     this.getMenuId=this.param.snapshot.paramMap.get('id');
