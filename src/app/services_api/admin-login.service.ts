@@ -5,10 +5,10 @@ import { Injectable } from '@angular/core';
   providedIn: 'root'
 })
 export class AdminLoginService {
-  baseUrl="https://localhost:7253/api/"
+  baseUrl="https://localhost:7284/api/"
   constructor(private http:HttpClient) { }
   login(obj:any)
   {
-    return this.http.post<any>(this.baseUrl+"login/AdminLogin",obj);
+    return this.http.post<any>(this.baseUrl+"MasterUserLogin/AdminLogin",obj);
   }
 }

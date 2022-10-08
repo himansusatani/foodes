@@ -34,23 +34,23 @@ export class MenupageComponent implements OnInit {
    
 
     //non veg food
-    this.getMenuId=this.param.snapshot.paramMap.get('id');
-    console.log(this.getMenuId,'getmenu');
-    if(this.getMenuId)
-    {
-      this.menuData=this.nonveg.fooddeatails.filter((value)=>{
-        return value.id == this.getMenuId;
-      });
-    }
+    // this.getMenuId=this.param.snapshot.paramMap.get('id');
+    // console.log(this.getMenuId,'getmenu');
+    // if(this.getMenuId)
+    // {
+    //   this.menuData=this.nonveg.fooddeatails.filter((value)=>{
+    //     return value.id == this.getMenuId;
+    //   });
+    // }
 
-    this.getMenuId=this.param.snapshot.paramMap.get('id');
-    console.log(this.getMenuId,'getmenu');
-    if(this.getMenuId)
-    {
-      this.menuData=this.veg.fooddeatails.filter((value)=>{
-        return value.id == this.getMenuId;
-      });
-      console.log(this.menuData,"menuData>>");
+    // this.getMenuId=this.param.snapshot.paramMap.get('id');
+    // console.log(this.getMenuId,'getmenu');
+    // if(this.getMenuId)
+    // {
+    //   this.menuData=this.veg.fooddeatails.filter((value)=>{
+    //     return value.id == this.getMenuId;
+    //   });
+    //   console.log(this.menuData,"menuData>>");
     }
   }
-}
+

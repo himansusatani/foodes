@@ -51,10 +51,12 @@
                             <input type="password" name="password" class="form-control rounded-right" placeholder="ENTER YOUR PASSWORD" formControlName="password" required>
                         </div>
                         <div class="text-center">
-                            <div class="btn-group">
-                                <a (click)="loginUser()" class="btn btn-primary text">User LogIn</a>
-                                <a (click)="loginAdmin()" class="btn btn-danger text">Admin LogIn</a>
-                            </div>
+                            <a (click)="loginUser()" class="btn btn-primary text">User LogIn</a>
+                            <a (click)="loginAdmin()" class="btn btn-danger folat-right text">Admin LogIn</a>
+                        </div>
+                        <div class="text-center">
+                            Don't Have Account?
+                            <a class=" text" routerLink="/register">Register Here</a>
                         </div>
                         <!-- <div class="row">
                             <div class="col-md-4">

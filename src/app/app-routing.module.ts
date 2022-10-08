@@ -15,6 +15,8 @@ import { AllmenuComponent } from './pages/allmenu/allmenu.component';
 import { VegComponent } from './pages/veg/veg.component';
 import { NonvegComponent } from './pages/nonveg/nonveg.component';
 import { PaymentComponent } from './pages/payment/payment.component';
+import { Menupage2Component } from './pages/menupage2/menupage2.component';
+import { Menupage3Component } from './pages/menupage3/menupage3.component';
 const routes: Routes = [
   {path:'', redirectTo:"login",pathMatch:"full"},
   {path:'login', component:LoginComponent},
@@ -24,6 +26,8 @@ const routes: Routes = [
   {path:'about',canActivate:[AuthGuard], component:AboutComponent},
   {path:'contact',canActivate:[AuthGuard], component:ContactComponent},
   {path:'menu/:id',canActivate:[AuthGuard], component:MenupageComponent},
+  {path:'menupage/:id',canActivate:[AuthGuard],component:Menupage2Component},
+  {path:'menupages/:id',canActivate:[AuthGuard],component:Menupage3Component},
   {path:'order-success',canActivate:[AuthGuard], component:OrderSuccessfullyComponent},
   {path:'veg',component:VegComponent},
   {path:'nonveg',component:NonvegComponent},

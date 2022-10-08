@@ -24,6 +24,8 @@ import { AllmenuComponent } from './pages/allmenu/allmenu.component';
 import { VegComponent } from './pages/veg/veg.component';
 import { NonvegComponent } from './pages/nonveg/nonveg.component';
 import { PaymentComponent } from './pages/payment/payment.component';
+import { Menupage2Component } from './pages/menupage2/menupage2.component';
+import { Menupage3Component } from './pages/menupage3/menupage3.component';
  
 
 @NgModule({
@@ -50,6 +52,8 @@ import { PaymentComponent } from './pages/payment/payment.component';
     VegComponent,
     NonvegComponent,
     PaymentComponent,
+    Menupage2Component,
+    Menupage3Component,
   ],
   imports: [
     BrowserModule,

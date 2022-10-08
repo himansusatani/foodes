@@ -1,6 +1,6 @@
 import { HttpClient } from '@angular/common/http';
 import { Component, OnInit } from '@angular/core';
-import { FormControl, FormGroup ,FormBuilder } from '@angular/forms';
+import { FormControl, FormGroup ,FormBuilder, Validators } from '@angular/forms';
 import { Router } from '@angular/router';
 
 import { AdminLoginService } from 'src/app/services_api/admin-login.service';
@@ -19,7 +19,6 @@ userdata :any=[];
 loginForm = new FormGroup({
   username:new FormControl(''),
   password:new FormControl('')
-
 })
   constructor(private FB: FormBuilder,private service:LoginService ,private http:HttpClient, private router:Router,private admin:AdminLoginService) {
       //logindata.login()
