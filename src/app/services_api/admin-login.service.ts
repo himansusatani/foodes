@@ -11,4 +11,11 @@ export class AdminLoginService {
   {
     return this.http.post<any>(this.baseUrl+"MasterUserLogin/AdminLogin",obj);
   }
+
+  // get all user detais
+  GetAllUserDetails(){
+    let userdetails="https://localhost:7284/api/MasterUserLogin/GetAllUserDetails";
+    return this.http.get(userdetails);
+  }
 }
+

@@ -1,0 +1,12 @@
+.banner {
+    background: url(../../../assets/images/adminback.jpg) no-repeat, center;
+    height: 100vh;
+    padding: 16.875rem 0 9.375rem;
+    background-size: cover;
+}
+
+.btn:hover {
+    background-color: var(--primary-color);
+    color: black;
+    transform: scale(1.1);
+}

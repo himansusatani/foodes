@@ -85,7 +85,7 @@ loginForm = new FormGroup({
         localStorage.setItem("isLoggedIn","true");
         this.isLoading=false;
         alert(data.strMsg);
-        this.router.navigate(['/menu'])
+        this.router.navigate(['/admin-main'])
       }
       else{
         this.isLoading=false;

@@ -17,8 +17,13 @@ import { NonvegComponent } from './pages/nonveg/nonveg.component';
 import { PaymentComponent } from './pages/payment/payment.component';
 import { Menupage2Component } from './pages/menupage2/menupage2.component';
 import { Menupage3Component } from './pages/menupage3/menupage3.component';
+import { AdminUserComponent } from './admin/admin-user/admin-user.component';
+import { MainAdminComponent } from './admin/main-admin/main-admin.component';
 const routes: Routes = [
   {path:'', redirectTo:"login",pathMatch:"full"},
+  // {path:'',redirectTo:"main-admin",pathMatch:"full"},
+  {path:'admin-main',component:MainAdminComponent},
+  {path:'admin-user',component:AdminUserComponent},
   {path:'login', component:LoginComponent},
   {path:'home', canActivate:[AuthGuard],  component:HomeComponent},
   {path:'menu',canActivate:[AuthGuard], component:MenuComponent},
@@ -33,7 +38,7 @@ const routes: Routes = [
   {path:'nonveg',component:NonvegComponent},
   {path: 'try-comp' ,canActivate:[AuthGuard], component:TryCommpComponent},
   {path:'register',component:RegisterComponent},
-  {path:'payment',component:PaymentComponent}
+  {path:'payment',component:PaymentComponent},
 ];
 
 @NgModule({
