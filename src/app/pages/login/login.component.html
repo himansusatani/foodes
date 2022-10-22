@@ -38,6 +38,16 @@
         <div class="col-md-4">
             <div class="card">
                 <div class="card-heder">
+                    <div class="card-header">
+                        <ul class="nav nav-tabs card-header-tabs">
+                            <li class="nav-item">
+                                <a class="nav-link " aria-current="true" routerLink="/login">UserLogIn</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" routerLink="/adminlogin">AdminLogIn</a>
+                            </li>
+                        </ul>
+                    </div>
                     <h1 class="text-center">LogIn <i class="bi bi-person-circle"></i></h1>
                 </div>
                 <form action="" [formGroup]="loginForm">
@@ -51,28 +61,13 @@
                             <input type="password" name="password" autocomplete="off" class="form-control rounded-right" placeholder="ENTER YOUR PASSWORD" formControlName="password" required>
                         </div>
                         <div class="text-center">
-                            <a (click)="loginUser()" class="btn btn-primary text">User LogIn</a>
-                            <a (click)="loginAdmin()" class="btn btn-danger folat-right text">Admin LogIn</a>
+                            <a (click)="loginUser()" class="btn btn-primary text">LogIn</a>
+                            <!-- <a (click)="loginAdmin()" class="btn btn-danger folat-right text">Admin LogIn</a> -->
                         </div>
                         <div class="text-center">
                             Don't Have Account?
                             <a class=" text" routerLink="/register">Register Here</a>
                         </div>
-                        <!-- <div class="row">
-                            <div class="col-md-4">
-                                <div class="form-group">
-                                    <button (click)="loginUser()" class="btn btn-primary form-control">User LogIn</button>
-                                    
-                                </div>
-                                <div class="form-group">
-                                    <button (click)="loginUser()" class="btn btn-primary form-control">Admin LogIn</button>
-                                   
-                                </div>
-                            </div>
-                        </div> -->
-                        <!-- <div style="margin-top: 32px;" class="text-center">
-                            <a class="fpwd" href=""> <u>FORGOT PASSWORD ?</u></a>
-                        </div> -->
                     </div>
                 </form>
             </div>

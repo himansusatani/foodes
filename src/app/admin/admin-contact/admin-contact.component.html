@@ -1,0 +1,23 @@
+<div class="container-fluid">
+    <button class="btn btn-dark col-md-2" routerLink="/admin-main"><i class="bi bi-arrow-bar-left"></i>  Back</button>
+    <table class="table table-bordered mt-5">
+        <thead>
+            <tr class="table-dark">
+                <th scope="col">#</th>
+                <th scope="col">Email</th>
+                <th scope="col">UserName</th>
+                <th scope="col">ContactNo.</th>
+                <th scope="col">Message</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="table-secondary" *ngFor="let user of UsercontactData">
+                <td>{{user.id}}</td>
+                <td>{{user.email}}</td>
+                <td>{{user.name}}</td>
+                <td>{{user.contactNo}}</td>
+                <td>{{user.message}}</td>
+            </tr>
+        </tbody>
+    </table>
+</div>

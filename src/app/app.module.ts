@@ -28,6 +28,9 @@ import { Menupage2Component } from './pages/menupage2/menupage2.component';
 import { Menupage3Component } from './pages/menupage3/menupage3.component';
 import { AdminUserComponent } from './admin/admin-user/admin-user.component';
 import { MainAdminComponent } from './admin/main-admin/main-admin.component';
+import { AdminLoginComponent } from './admin/admin-login/admin-login.component';
+import { AdminContactComponent } from './admin/admin-contact/admin-contact.component';
+import { NgToastModule } from 'ng-angular-popup';
  
 
 @NgModule({
@@ -58,6 +61,8 @@ import { MainAdminComponent } from './admin/main-admin/main-admin.component';
     Menupage3Component,
     AdminUserComponent,
     MainAdminComponent,
+    AdminLoginComponent,
+    AdminContactComponent,
   ],
   imports: [
     BrowserModule,
@@ -65,6 +70,7 @@ import { MainAdminComponent } from './admin/main-admin/main-admin.component';
     AppRoutingModule,
     ReactiveFormsModule,
     HttpClientModule,
+    NgToastModule
     
  
   ],

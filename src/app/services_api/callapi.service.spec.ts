@@ -1,13 +1,13 @@
 import { TestBed } from '@angular/core/testing';
 
-import { LoginService } from './login.service';
+import { CallapiService } from './callapi.service';
 
-describe('LoginService', () => {
-  let service: LoginService;
+describe('CallapiService', () => {
+  let service: CallapiService;
 
   beforeEach(() => {
     TestBed.configureTestingModule({});
-    service = TestBed.inject(LoginService);
+    service = TestBed.inject(CallapiService);
   });
 
   it('should be created', () => {

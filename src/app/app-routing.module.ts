@@ -19,11 +19,17 @@ import { Menupage2Component } from './pages/menupage2/menupage2.component';
 import { Menupage3Component } from './pages/menupage3/menupage3.component';
 import { AdminUserComponent } from './admin/admin-user/admin-user.component';
 import { MainAdminComponent } from './admin/main-admin/main-admin.component';
+import { AdminLoginComponent } from './admin/admin-login/admin-login.component';
+import { AdminContactComponent } from './admin/admin-contact/admin-contact.component';
+
+
 const routes: Routes = [
   {path:'', redirectTo:"login",pathMatch:"full"},
   // {path:'',redirectTo:"main-admin",pathMatch:"full"},
+  {path:'adminlogin' ,component:AdminLoginComponent},
   {path:'admin-main',component:MainAdminComponent},
   {path:'admin-user',component:AdminUserComponent},
+  {path:'admin-contactus',component:AdminContactComponent},
   {path:'login', component:LoginComponent},
   {path:'home', canActivate:[AuthGuard],  component:HomeComponent},
   {path:'menu',canActivate:[AuthGuard], component:MenuComponent},

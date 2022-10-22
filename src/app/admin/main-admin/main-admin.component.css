@@ -3,10 +3,17 @@
     height: 100vh;
     padding: 16.875rem 0 9.375rem;
     background-size: cover;
+    opacity: 0.8;
+    z-index: -3;
 }
 
 .btn:hover {
     background-color: var(--primary-color);
     color: black;
     transform: scale(1.1);
+}
+
+.text {
+    color: rgb(0, 0, 0);
+    font-weight: 900;
 }

@@ -3,7 +3,9 @@ import { HttpClient } from '@angular/common/http';
 import { Component, OnInit } from '@angular/core';
 import { FormBuilder, FormControl, FormGroup, Validators } from '@angular/forms';
 import { Router } from '@angular/router';
-import { RegisterService } from 'src/app/services_api/register.service';
+import { NgToastService } from 'ng-angular-popup';
+import { CallapiService } from 'src/app/services_api/callapi.service';
+
 
 @Component({
   selector: 'app-register',
@@ -12,7 +14,7 @@ import { RegisterService } from 'src/app/services_api/register.service';
 })
 export class RegisterComponent implements OnInit {
   
-  constructor(private FB: FormBuilder ,private http:HttpClient, private router:Router,private registerservice:RegisterService) {}
+  constructor(private FB: FormBuilder ,private http:HttpClient, private router:Router,private service:CallapiService,private toastr:NgToastService) {}
   
   
   registerform = new FormGroup({
@@ -35,18 +37,18 @@ export class RegisterComponent implements OnInit {
   onsubmit()
   { 
     if(this.registerform.valid){
-      this.registerservice.register(this.registerform.value).subscribe({next:(res => {
-        alert("ddone");
+      this.service.register(this.registerform.value).subscribe({next:(res => {
+       this.toastr.success({detail:"Add Details Successfully...!!",duration:5000}) 
       })
     })
     ,(error: { message: any; })=>{
       // this.tostr.error("Login Error","Invailid Username & Password");
-      alert (error.message);
+      this.toastr.error({detail:"Please Fill Up Again",summary:error.message,duration:5000})
     }
     console.log(this.registerform.value);
     }
     else{
-      alert('dont insert ');
+      this.toastr.error({detail:"We Cant Insert Your Data",duration:5000})
     }
 
   }

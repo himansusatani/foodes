@@ -1,0 +1,73 @@
+<!-- <div class="container banner">
+    <div class="content">
+        <h1 class="md-5">LOG IN <i class="bi bi-person-circle"></i></h1>
+        <div class="row">
+            <form [formGroup]="login" (ngSubmit)="send()">
+                <div class="row">
+                    <div class="row">
+                        <div class=".col-md-6 .offset-md-3">
+                            <div class="form-group">
+                                <label for="" class="email">Email :</label>
+                                <input type="email" class="form-control" placeholder="ENTER YOUR EMAIL" name="Email" formControlName="Email">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class=".col-md-6 .offset-md-3">
+                            <div class="form-group">
+                                <label for="" class="password">Password :</label>
+                                <input type="password" class="form-control" placeholder="ENTER YOUR PASSWORD" name="password" formControlName="password">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button (click)="send()" class="btn btn-primary" routerLink="home">LogIn</button>
+                <a>
+                    <p>Forgot Password ?</p>
+                </a>
+            </form>
+        </div>
+    </div>
+</div> -->
+
+
+<div class=" banner">
+    <div class="row">
+        <div class="col-md-4">
+        </div>
+        <div class="col-md-4">
+            <div class="card">
+                <div class="card-heder">
+                    <div class="card-header">
+                        <ul class="nav nav-tabs card-header-tabs">
+                            <li class="nav-item">
+                                <a class="nav-link" aria-current="true" routerLink="/login">UserLogIn</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" routerLink="adminlogin">AdminLogIn</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <h1 class="text-center">AdminLogin <i class="bi bi-person-circle"></i></h1>
+                </div>
+                <form action="" [formGroup]="loginForm">
+                    <div class=" card-body">
+                        <div class="form-group">
+                            <label for="" class="text">Username</label>
+                            <input type="text" name="username" autocomplete="off" class="form-control" placeholder="ENTER YOUR USERNAME" formControlName="username" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="" class="password">Password</label>
+                            <input type="password" name="password" autocomplete="off" class="form-control rounded-right" placeholder="ENTER YOUR PASSWORD" formControlName="password" required>
+                        </div>
+                        <div class="text-center">
+                            <a (click)="loginAdmin()" class="btn btn-primary text">LogIn</a>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="col-md-3">
+        </div>
+    </div>
+</div>
