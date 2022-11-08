@@ -1,6 +1,10 @@
+import { HttpClient } from '@angular/common/http';
 import { Component, OnInit } from '@angular/core';
-import { ActivatedRoute } from '@angular/router';
+import { FormBuilder, FormControl, FormGroup, Validators } from '@angular/forms';
+import { ActivatedRoute, Router } from '@angular/router';
+import { NgToastService } from 'ng-angular-popup';
 import { VegService } from 'src/app/services/veg.service';
+import { CallapiService } from 'src/app/services_api/callapi.service';
 
 @Component({
   selector: 'app-menupage3',
@@ -9,11 +13,35 @@ import { VegService } from 'src/app/services/veg.service';
 })
 export class Menupage3Component implements OnInit {
 
-  constructor(private param:ActivatedRoute,private veg:VegService) { }
+  order = new FormGroup({
+   
+    foodname:new FormControl(''),
+    
+    username:new FormControl(''),
+    fullname:new FormControl(''),
+    email:new FormControl(''),
+    mobile:new FormControl(''),
+    typeoffood:new FormControl(''),
+    address:new FormControl('')
+  });
+
+  constructor(private param:ActivatedRoute,private veg:VegService,private http:HttpClient, private router:Router,private service:CallapiService,private toastr:NgToastService,private FB: FormBuilder) { }
   getMenuId:any;
   menuData:any;
   ngOnInit(): void {
     
+    this.order = this.FB.group({
+      
+      foodname:['',Validators.required],
+      
+      username:['',Validators.required],
+      fullname:['',Validators.required],
+      email:['',Validators.required],
+      mobile:['',Validators.required],
+      typeoffood:['',Validators.required],
+      address:['',Validators.required]
+      });
+
     this.getMenuId=this.param.snapshot.paramMap.get('id');
     console.log(this.getMenuId,'getmenu');
     if(this.getMenuId)
@@ -22,6 +50,20 @@ export class Menupage3Component implements OnInit {
         return value.id == this.getMenuId;
       });
       console.log(this.menuData,"menuData>>");
+    }
+  }
+
+  onsubmit()
+  {
+    if(this.order.valid){
+      this.service.userorder(this.order.value).subscribe({next:(res => {
+        this.toastr.success({detail:"Add Order Successfully...!!",duration:5000})
+      })
+    })
+    console.log(this.order.value);
+    }
+    else{
+      this.toastr.error({detail:"we cant save your order",duration:5000})
     }
   }
 }

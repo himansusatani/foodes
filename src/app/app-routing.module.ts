@@ -21,6 +21,9 @@ import { AdminUserComponent } from './admin/admin-user/admin-user.component';
 import { MainAdminComponent } from './admin/main-admin/main-admin.component';
 import { AdminLoginComponent } from './admin/admin-login/admin-login.component';
 import { AdminContactComponent } from './admin/admin-contact/admin-contact.component';
+import { AdminOrderComponent } from './admin/admin-order/admin-order.component';
+import { AdminVegfoodComponent } from './admin/admin-vegfood/admin-vegfood.component';
+import { AdminUpdateComponent } from './admin/admin-update/admin-update.component';
 
 
 const routes: Routes = [
@@ -30,6 +33,9 @@ const routes: Routes = [
   {path:'admin-main',component:MainAdminComponent},
   {path:'admin-user',component:AdminUserComponent},
   {path:'admin-contactus',component:AdminContactComponent},
+  {path:'admin-order',component:AdminOrderComponent},
+  {path:'admin-vegfood',component:AdminVegfoodComponent},
+  {path:'admin-update',component:AdminUpdateComponent},
   {path:'login', component:LoginComponent},
   {path:'home', canActivate:[AuthGuard],  component:HomeComponent},
   {path:'menu',canActivate:[AuthGuard], component:MenuComponent},

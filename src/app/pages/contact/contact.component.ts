@@ -14,8 +14,8 @@ export class ContactComponent implements OnInit {
 
   contact = new FormGroup({
     name:new FormControl('',[Validators.required]),
-    email : new FormControl('',[Validators.required,Validators.email]),
-    phone : new FormControl('',[Validators.required]),
+    email : new FormControl('',[Validators.required]),
+    phone : new FormControl(''),
     message : new FormControl('')
   });
  
@@ -46,7 +46,7 @@ export class ContactComponent implements OnInit {
     this.contact = this.FB.group({
       name:[''],
       email:[''],
-      phone:[''],
+      phone:['',Validators.required],
       message:['']
     });
   }

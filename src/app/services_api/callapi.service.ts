@@ -24,15 +24,22 @@ export class CallapiService {
   //user registeration
   register(obj:any)
   {
-    return this.http.post(this.baseUrl+"MasterUserLogin/Add User",obj);
+    return this.http.post<any>(this.baseUrl+"MasterUserLogin/AddUser",obj);
   }
 
   // contact us page 
   contactus(obj:any)
   {
-    return this.http.post(this.baseUrl+"MasterUserLogin/ContactUs",obj)
+    return this.http.post<any>(this.baseUrl+"MasterUserLogin/ContactUs",obj)
   }
 
+  // order details
+  userorder(obj:any)
+  {
+    return this.http.post<any>(this.baseUrl+"MasterSecond/OrderDetails",obj)
+  }
+
+  
 
 
                               // ADMIN SIDE
@@ -57,6 +64,18 @@ export class CallapiService {
      return this.http.get(contactus);
    }
 
+   //get all order details
+   GetAllUserOrderDetails()
+   {
+    let userorder=(this.baseUrl+"MasterUserLogin/AllOrderDetails");
+    return this.http.get(userorder);
+   }
 
-   
+   //veg stock manage
+  
+    vegstock(obj:any)
+  {
+    return this.http.post<any>(this.baseUrl+"MasterSecond/VegFoodStock",obj)
+  }
+  
 }

@@ -15,9 +15,18 @@ UserData:any=[];
           this.UserData=data;
           // console.log(data);
     })
-
   }
 
+  update(id: string){
+
+    let currentproduct = this.UserData.find((p) => {return p.id == id});
+    console.log(currentproduct);
+
+  }
+  delete(id:string)
+  {
+    this.http.delete('https://localhost:7284/api/MasterUserLogin/DeleteUser/'+id).subscribe();
+  }
   ngOnInit(): void {
 
   }

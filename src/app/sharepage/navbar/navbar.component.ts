@@ -1,5 +1,6 @@
 import { Component, OnInit } from '@angular/core';
 import { Router } from '@angular/router';
+import { NgToastService } from 'ng-angular-popup';
 
 @Component({
   selector: 'app-navbar',
@@ -8,7 +9,7 @@ import { Router } from '@angular/router';
 })
 export class NavbarComponent implements OnInit {
 
-  constructor(private route:Router) { }
+  constructor(private route:Router,public toastr:NgToastService) { }
 
   ngOnInit(): void {
   }
@@ -17,7 +18,8 @@ export class NavbarComponent implements OnInit {
     localStorage.removeItem('userData');
     localStorage.removeItem('username');
     localStorage.removeItem('token');
-    alert ("LogOut SuccessFully ............!");
+    // alert ("LogOut SuccessFully ............!");
+    this.toastr.success({detail:"LogOut Successfullyy....!!",duration:5000})
     this.route.navigate(['/login']);
   }
 

@@ -31,6 +31,9 @@ import { MainAdminComponent } from './admin/main-admin/main-admin.component';
 import { AdminLoginComponent } from './admin/admin-login/admin-login.component';
 import { AdminContactComponent } from './admin/admin-contact/admin-contact.component';
 import { NgToastModule } from 'ng-angular-popup';
+import { AdminOrderComponent } from './admin/admin-order/admin-order.component';
+import { AdminVegfoodComponent } from './admin/admin-vegfood/admin-vegfood.component';
+import { AdminUpdateComponent } from './admin/admin-update/admin-update.component';
  
 
 @NgModule({
@@ -63,6 +66,9 @@ import { NgToastModule } from 'ng-angular-popup';
     MainAdminComponent,
     AdminLoginComponent,
     AdminContactComponent,
+    AdminOrderComponent,
+    AdminVegfoodComponent,
+    AdminUpdateComponent,
   ],
   imports: [
     BrowserModule,
