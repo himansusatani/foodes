@@ -11,16 +11,27 @@ export class NavbarComponent implements OnInit {
 
   constructor(private route:Router,public toastr:NgToastService) { }
 
-  ngOnInit(): void {
-  }
-
+  isLoggedIn=true;
   logout(){
     localStorage.removeItem('userData');
     localStorage.removeItem('username');
     localStorage.removeItem('token');
+    localStorage.removeItem('objUser');
+    localStorage.removeItem('isLoggedIn');
+    localStorage.removeItem('Id');
+   
     // alert ("LogOut SuccessFully ............!");
     this.toastr.success({detail:"LogOut Successfullyy....!!",duration:5000})
     this.route.navigate(['/login']);
+  }
+
+  
+  ngOnInit(): void {
+    // let dt = localStorage.removeItem('username');
+    //   if(dt=null)
+    //   {
+    //     this.isLoggedIn=false;
+    //   }
   }
 
 }
