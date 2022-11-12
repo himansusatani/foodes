@@ -14,7 +14,7 @@ import { CallapiService } from 'src/app/services_api/callapi.service';
   styleUrls: ['./menupage.component.css']
 })
 export class MenupageComponent implements OnInit {
-
+  currentRating=2;
 
   order = new FormGroup({
     username:new FormControl(''),
@@ -28,6 +28,7 @@ export class MenupageComponent implements OnInit {
   constructor(private FB: FormBuilder,private param:ActivatedRoute, private service1:OrderDetailsService ,private http:HttpClient, private router:Router,private service:CallapiService,private toastr:NgToastService) { }
   getMenuId:any;
   menuData:any;
+  isDone:boolean=false;
   ngOnInit(): void {
 
     this.order = this.FB.group({
@@ -53,7 +54,7 @@ export class MenupageComponent implements OnInit {
 
     onsubmit()
     {
-      if(this.order.valid){
+      if(this.order.valid ,this.isDone=true){
         this.service.userorder(this.order.value).subscribe({next:(res => {
           this.toastr.success({detail:"Add Order Successfully...!!",duration:5000})
         })
@@ -66,6 +67,31 @@ export class MenupageComponent implements OnInit {
       else{
         this.toastr.error({detail:"we cant save your order",duration:5000})
       }
+    }
+
+    get username()
+    {
+      return this.order.get('username');
+    }
+    get fullname()
+    {
+      return this.order.get('fullname');
+    }
+    get email()
+    {
+      return this.order.get('email');
+    }
+    get mobile()
+    {
+      return this.order.get('mobile');
+    }
+    get typeoffood()
+    {
+      return this.order.get('typeoffood');
+    }
+    get address()
+    {
+      return this.order.get('address');
     }
   }
 

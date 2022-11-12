@@ -19,6 +19,7 @@ export class AdminVegfoodComponent implements OnInit {
     name:new FormControl(''),
     details:new FormControl(''),
     price:new FormControl(''),
+    img:new FormControl(''),
     // password:new FormControl('')
   });
 
@@ -28,6 +29,7 @@ export class AdminVegfoodComponent implements OnInit {
     name:['',Validators.required],
     details:['',Validators.required],
     price:['',Validators.required],
+    img:['']
     // password:['',Validators.required]
     });
   }

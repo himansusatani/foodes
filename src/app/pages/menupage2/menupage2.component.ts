@@ -13,7 +13,7 @@ import { CallapiService } from 'src/app/services_api/callapi.service';
   styleUrls: ['./menupage2.component.css']
 })
 export class Menupage2Component implements OnInit {
-
+  currentRating=2;
   order = new FormGroup({
     img:new FormControl(''),
     foodname:new FormControl(''),
@@ -73,4 +73,28 @@ export class Menupage2Component implements OnInit {
       }
     }
 
+    get username()
+    {
+      return this.order.get('username');
+    }
+    get fullname()
+    {
+      return this.order.get('fullname');
+    }
+    get email()
+    {
+      return this.order.get('email');
+    }
+    get mobile()
+    {
+      return this.order.get('mobile');
+    }
+    get typeoffood()
+    {
+      return this.order.get('typeoffood');
+    }
+    get address()
+    {
+      return this.order.get('address');
+    }
 }

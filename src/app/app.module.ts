@@ -34,6 +34,8 @@ import { NgToastModule } from 'ng-angular-popup';
 import { AdminOrderComponent } from './admin/admin-order/admin-order.component';
 import { AdminVegfoodComponent } from './admin/admin-vegfood/admin-vegfood.component';
 import { AdminUpdateComponent } from './admin/admin-update/admin-update.component';
+import { NgbModule } from '@ng-bootstrap/ng-bootstrap';
+
  
 
 @NgModule({
@@ -76,7 +78,8 @@ import { AdminUpdateComponent } from './admin/admin-update/admin-update.componen
     AppRoutingModule,
     ReactiveFormsModule,
     HttpClientModule,
-    NgToastModule
+    NgToastModule,
+    NgbModule
     
  
   ],

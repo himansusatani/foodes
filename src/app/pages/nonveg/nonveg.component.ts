@@ -7,7 +7,7 @@ import { NonvegService } from 'src/app/services/nonveg.service';
   styleUrls: ['./nonveg.component.css']
 })
 export class NonvegComponent implements OnInit {
-
+  currentRating=4;
   constructor(private nonveg:NonvegService) { }
 fooddata:any;
   ngOnInit(): void {

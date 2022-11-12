@@ -12,11 +12,10 @@ import { CallapiService } from 'src/app/services_api/callapi.service';
   styleUrls: ['./menupage3.component.css']
 })
 export class Menupage3Component implements OnInit {
+  currentRating=2;
 
   order = new FormGroup({
-   
     foodname:new FormControl(''),
-    
     username:new FormControl(''),
     fullname:new FormControl(''),
     email:new FormControl(''),
@@ -66,4 +65,29 @@ export class Menupage3Component implements OnInit {
       this.toastr.error({detail:"we cant save your order",duration:5000})
     }
   }
+
+  get username()
+    {
+      return this.order.get('username');
+    }
+    get fullname()
+    {
+      return this.order.get('fullname');
+    }
+    get email()
+    {
+      return this.order.get('email');
+    }
+    get mobile()
+    {
+      return this.order.get('mobile');
+    }
+    get typeoffood()
+    {
+      return this.order.get('typeoffood');
+    }
+    get address()
+    {
+      return this.order.get('address');
+    }
 }

@@ -9,7 +9,7 @@ import { VegService } from 'src/app/services/veg.service';
 export class VegComponent implements OnInit {
 fooddata:any;
   constructor(private veg:VegService) { }
-
+  currentRating= 4;
   ngOnInit(): void {
     this.fooddata=this.veg.fooddeatails
   }
