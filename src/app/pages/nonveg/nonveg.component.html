@@ -1,16 +1,18 @@
-<div class="container mt-5  mb-5">
+<div class="container  mt-5  mb-5">
     <a class="btn btn-dark ms-4 mb-3" routerLink="/allmenu"><i class="bi bi-arrow-bar-left"></i> Back</a>
-    <div class="row">
+    <div class="row ">
         <div class="col-lg-4  mb-3 mr-2" *ngFor="let fd of fooddata">
             <div class="foodbox mr-2">
                 <div class="foodbox card ">
-                    <img src="{{fd.foodImg}} " alt=" ">
-                    <h1>{{fd.foodName}}</h1><i class="bi bi-heart-fill" style="color: red;"></i>
-                    <p>{{fd.foodDetails}}</p>
+                    <input type="hidden" value="{{fd.id}}" id="item_id">
+                    <img src="{{(fd.foodimg)}}" />
+                    <h1>{{fd.foodname}}</h1>
+                    <i class="bi bi-heart-fill" style="color: red;"></i>
+                    <p>{{fd.fooddetails}}</p>
                     <ngb-rating [max]="5" [(rate)]="currentRating"></ngb-rating>
                     <div>Rating: {{currentRating}}</div>
-                    <p>{{fd.foodPrice | currency:'INR'}}</p>
-                    <a class="buybtn " [routerLink]="[ '/menupage',fd.id] ">BUY NOW  <i class="bi bi-bag-fill "></i></a>
+                    <p>{{fd.foodprice}}</p>
+                    <a class="buybtn " [routerLink]="[ '/menupage',fd.id] " (click)="addTobag(fd.id)">BUY NOW  <i class="bi bi-bag-fill "></i></a>
                     <!-- <a class="buybtn " routerLink="/home ">CANCLE</a> -->
                 </div>
             </div>

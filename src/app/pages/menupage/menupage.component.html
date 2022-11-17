@@ -99,9 +99,10 @@
                         <span class="card-text form-control" style="color:red" *ngIf="address && address.invalid && address.touched">Field Is Required</span>
                         <h3>your payable amount {{menuData[0].foodPrice | currency:'INR'}}</h3>
 
-                        <h2>Payment Methos</h2>
+                        <h2>Payment Methos:-</h2>
                         <button [disabled]="order.invalid" (click)="onsubmit()" class="btn btn-primary" routerLink="/order-success"><i class="bi bi-house-check-fill"></i> Case On Delivery</button>
-                        <button [disabled]="order.invalid" (click)="onsubmit()" class="btn btn-primary" routerLink="/order-success"><i class="bi bi-bank2"></i> Via Bank</button>
+
+                        <button class="" [disabled]="order.invalid" (click)="onsubmit()" class="btn btn-primary" routerLink="/bank-pay"><i class="bi bi-bank2"></i> Via Bank</button>
                     </div>
 
                 </div>

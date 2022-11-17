@@ -35,6 +35,9 @@ import { AdminOrderComponent } from './admin/admin-order/admin-order.component';
 import { AdminVegfoodComponent } from './admin/admin-vegfood/admin-vegfood.component';
 import { AdminUpdateComponent } from './admin/admin-update/admin-update.component';
 import { NgbModule } from '@ng-bootstrap/ng-bootstrap';
+import { BankPayComponent } from './pages/bank-pay/bank-pay.component';
+import { VegtryComponent } from './admin/vegtry/vegtry.component';
+import { NonvegtryComponent } from './admin/nonvegtry/nonvegtry.component';
 
  
 
@@ -71,6 +74,9 @@ import { NgbModule } from '@ng-bootstrap/ng-bootstrap';
     AdminOrderComponent,
     AdminVegfoodComponent,
     AdminUpdateComponent,
+    BankPayComponent,
+    VegtryComponent,
+    NonvegtryComponent,
   ],
   imports: [
     BrowserModule,

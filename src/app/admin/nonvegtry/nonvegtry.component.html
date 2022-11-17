@@ -1,0 +1,46 @@
+<!-- <form [formGroup]="loginForm"><br> foodName <input type="text" formControlName="foodname"><br> fooddetails => <input type="text" formControlName="fooddetails"><br> foodprice =><input type="texy" formControlName="foodprice"><br> <br> foodimg =>
+    <input type="file" (change)="handleInputChange($event)"><br>
+    <input type="hidden" formControlName="foodimg" [value]="imageSrc">
+    <input type="submit" (click)="onsub()">
+</form> -->
+
+<div class="contianer-fluid">
+    <div class="row">
+        <div class="col-md-3"></div>
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-header">
+                    <h1 class="text-center">Upload NonVeg Food</h1>
+                </div>
+                <form action="" [formGroup]="loginForm">
+                    <div class="card-body">
+                        <!-- <div class="form-group">
+                            <input type="hidden" value="0" class="form-control mt-2" formControlName="id">
+                        </div> -->
+                        <div class="form-group">
+                            <!-- <img [src]="imageurl" alt="" style="width: 200px;height: 200px;">
+                            <input type="file"  (change)="handleFileInput($event.target.files)">
+                            <input type="file" #imgae accept="image/* " (change)='onImageChange($event)' formControlName="img"> -->
+                            <input type="file" (change)="handleInputChange($event)"><br>
+                            <input type="hidden" formControlName="foodimg" [value]="imageSrc">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-control mt-2" placeholder="ENTER FOOD NAME" formControlName="foodname">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-control mt-2" placeholder="ENTER FOOD DETAILS" formControlName="fooddetails">
+                        </div>
+                        <div class="form-group">
+                            <input type="text" class="form-control mt-2" placeholder="ENTER FOOD PRICE" formControlName="foodprice">
+                        </div>
+                        <div class="form-group">
+                            <button (click)="onsub()" class="btn btn-primary mt-2">SUBMIT</button>
+                        </div>
+
+                    </div>
+                </form>
+            </div>
+        </div>
+        <div class="col-md-3"></div>
+    </div>
+</div>

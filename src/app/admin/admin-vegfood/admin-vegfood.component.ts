@@ -16,6 +16,7 @@ export class AdminVegfoodComponent implements OnInit {
   
   
   veg = new FormGroup({
+    // id:new FormControl('0'),
     name:new FormControl(''),
     details:new FormControl(''),
     price:new FormControl(''),
@@ -26,6 +27,7 @@ export class AdminVegfoodComponent implements OnInit {
 
   ngOnInit(): void {
     this.veg = this.FB.group({
+      // id:['0',Validators.required],
     name:['',Validators.required],
     details:['',Validators.required],
     price:['',Validators.required],
@@ -40,12 +42,12 @@ export class AdminVegfoodComponent implements OnInit {
   { 
     if(this.veg.valid){
       this.service.vegstock(this.veg.value).subscribe({next:(res => {
-       this.toastr.success({detail:"Add Details Successfully...!!",duration:5000}) 
+       this.toastr.success({detail:"Add Details Successfully...!!",duration:5000}),
+       console.log(res) 
       })
     })
     ,(error: { message: any; })=>{
-      // this.tostr.error("Login Error","Invailid Username & Password");
-      this.toastr.error({detail:"Please Fill Up Again",summary:error.message,duration:5000})
+      this.toastr.error({detail:"Please Fill Up Again",summary:"adddddddddd",duration:5000})
     }
     console.log(this.veg.value);
     }
@@ -56,12 +58,37 @@ export class AdminVegfoodComponent implements OnInit {
   }
   handleFileInput(file:FileList){
     this.fileToUpload=file.item(0);
-    //show image preview here
+    // show image preview here
     var render = new FileReader();
     render.onload = (event:any) => {
       this.imageurl = event.target.result;
     }
     render.readAsDataURL(this.fileToUpload);
   }
+
+  onImageChange(e) {
+    const reader = new FileReader();
+    
+    if(e.target.files && e.target.files.length) {
+      const [file] = e.target.files;
+      reader.readAsDataURL(file);
+    
+      reader.onload = () => {
+        this.imageurl = reader.result as string;
+        this.veg.patchValue({
+          imgSrc: reader.result
+        });
+   
+      };
+    }
+  }
+   
+  // upload(){
+  //   console.log(this.veg.value);
+  //   this.httpClient.post('http://localhost:8888/file-upload.php', this.uploadForm.value)
+  //     .subscribe(response => {
+  //       alert('Image has been uploaded.');
+  //     })
+  // }
 
 }

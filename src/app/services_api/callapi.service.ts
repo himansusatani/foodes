@@ -36,9 +36,34 @@ export class CallapiService {
   // order details
   userorder(obj:any)
   {
+    
     return this.http.post<any>(this.baseUrl+"MasterSecond/OrderDetails",obj)
   }
 
+  //Get Veg Food
+  GetVegFood()
+  {
+    let vegfood = "https://localhost:7284/api/MasterUserLogin/GetAllVegFood";
+    return this.http.get(vegfood);
+  }
+
+  GetNonVegFood()
+  {
+    let vegfood = "https://localhost:7284/api/MasterUserLogin/GetAllNonVegFood";
+    return this.http.get(vegfood);
+  }
+
+  getorderdata(id:any)
+  {
+    let orderd = 'https://localhost:7284/api/MasterUserLogin/SearchUser/'+id;
+    return this.http.get(orderd);
+  }
+
+  getnonorderdata(id:any)
+  {
+    let orderd = 'https://localhost:7284/api/MasterUserLogin/nonvegfood/'+id;
+    return this.http.get(orderd);
+  }
   
 
 
@@ -75,7 +100,11 @@ export class CallapiService {
   
     vegstock(obj:any)
   {
-    return this.http.post<any>(this.baseUrl+"MasterSecond/VegFoodStock",obj)
+    return this.http.post<any>(this.baseUrl+"third/MasterFoodVeg",obj);
   }
-  
+
+  Nonvegstock(obj:any)
+  {
+    return this.http.post<any>(this.baseUrl+"third/MasterFoodNonVeg",obj);
+  }
 }

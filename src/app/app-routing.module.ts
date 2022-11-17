@@ -24,6 +24,9 @@ import { AdminContactComponent } from './admin/admin-contact/admin-contact.compo
 import { AdminOrderComponent } from './admin/admin-order/admin-order.component';
 import { AdminVegfoodComponent } from './admin/admin-vegfood/admin-vegfood.component';
 import { AdminUpdateComponent } from './admin/admin-update/admin-update.component';
+import { BankPayComponent } from './pages/bank-pay/bank-pay.component';
+import { VegtryComponent } from './admin/vegtry/vegtry.component';
+import { NonvegtryComponent } from './admin/nonvegtry/nonvegtry.component';
 
 
 const routes: Routes = [
@@ -45,12 +48,15 @@ const routes: Routes = [
   {path:'menu/:id',canActivate:[AuthGuard], component:MenupageComponent},
   {path:'menupage/:id',canActivate:[AuthGuard],component:Menupage2Component},
   {path:'menupages/:id',canActivate:[AuthGuard],component:Menupage3Component},
+  {path:'bank-pay' ,canActivate:[AuthGuard],component:BankPayComponent},
   {path:'order-success',canActivate:[AuthGuard], component:OrderSuccessfullyComponent},
   {path:'veg',component:VegComponent},
   {path:'nonveg',component:NonvegComponent},
   {path: 'try-comp' ,canActivate:[AuthGuard], component:TryCommpComponent},
   {path:'register',component:RegisterComponent},
   {path:'payment',component:PaymentComponent},
+  {path:'vegtry',component:VegtryComponent},
+  {path:'nonvegtry',component:NonvegtryComponent}
 ];
 
 @NgModule({

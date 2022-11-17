@@ -12,10 +12,10 @@ import { CallapiService } from 'src/app/services_api/callapi.service';
   styleUrls: ['./menupage3.component.css']
 })
 export class Menupage3Component implements OnInit {
-  currentRating=2;
+  currentRating=4;
 
   order = new FormGroup({
-    foodname:new FormControl(''),
+    // foodname:new FormControl(''),
     username:new FormControl(''),
     fullname:new FormControl(''),
     email:new FormControl(''),
@@ -24,30 +24,42 @@ export class Menupage3Component implements OnInit {
     address:new FormControl('')
   });
 
-  constructor(private param:ActivatedRoute,private veg:VegService,private http:HttpClient, private router:Router,private service:CallapiService,private toastr:NgToastService,private FB: FormBuilder) { }
+  constructor(private param:ActivatedRoute,private veg:VegService,private http:HttpClient, private router:Router,private service:CallapiService,private toastr:NgToastService,private FB: FormBuilder) { 
+    this.service.getorderdata(localStorage.getItem("foodid")).subscribe((data) => {
+      this.menuData = data;
+      console.log(this.menuData);
+    })
+  }
   getMenuId:any;
   menuData:any;
+  fooddata:any;
   ngOnInit(): void {
     
     this.order = this.FB.group({
       
-      foodname:['',Validators.required],
+      // foodname:[''],
       
-      username:['',Validators.required],
-      fullname:['',Validators.required],
-      email:['',Validators.required],
-      mobile:['',Validators.required],
-      typeoffood:['',Validators.required],
-      address:['',Validators.required]
+      username:[''],
+      fullname:[''],
+      email:[''],
+      mobile:[''],
+      typeoffood:[''],
+      address:['']
       });
+      
 
-    this.getMenuId=this.param.snapshot.paramMap.get('id');
-    console.log(this.getMenuId,'getmenu');
+    // this.getMenuId=this.param.snapshot.paramMap.get('id');
+    // console.log(this.getMenuId,'getmenu');
     if(this.getMenuId)
     {
-      this.menuData=this.veg.fooddeatails.filter((value)=>{
-        return value.id == this.getMenuId;
-      });
+      // this.menuData=this.veg.fooddeatails.filter((value)=>{
+      //   return value.id == this.getMenuId;
+      // });
+      this.menuData=this.service.GetVegFood().subscribe(data => {
+      //  return this.fooddata.id == this.getMenuId;
+        this.menuData=data;
+        console.log(this.fooddata);
+      })
       console.log(this.menuData,"menuData>>");
     }
   }
@@ -66,28 +78,28 @@ export class Menupage3Component implements OnInit {
     }
   }
 
-  get username()
-    {
-      return this.order.get('username');
-    }
-    get fullname()
-    {
-      return this.order.get('fullname');
-    }
-    get email()
-    {
-      return this.order.get('email');
-    }
-    get mobile()
-    {
-      return this.order.get('mobile');
-    }
-    get typeoffood()
-    {
-      return this.order.get('typeoffood');
-    }
-    get address()
-    {
-      return this.order.get('address');
-    }
+  // get username()
+  //   {
+  //     return this.order.get('username');
+  //   }
+  //   get fullname()
+  //   {
+  //     return this.order.get('fullname');
+  //   }
+  //   get email()
+  //   {
+  //     return this.order.get('email');
+  //   }
+  //   get mobile()
+  //   {
+  //     return this.order.get('mobile');
+  //   }
+  //   get typeoffood()
+  //   {
+  //     return this.order.get('typeoffood');
+  //   }
+  //   get address()
+  //   {
+  //     return this.order.get('address');
+  //   }
 }

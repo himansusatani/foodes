@@ -8,10 +8,13 @@
                 </div>
                 <form action="" [formGroup]="veg">
                     <div class="card-body">
+                        <!-- <div class="form-group">
+                            <input type="hidden" value="0" class="form-control mt-2" formControlName="id">
+                        </div> -->
                         <div class="form-group">
                             <img [src]="imageurl" alt="" style="width: 200px;height: 200px;">
                             <!-- <input type="file"  (change)="handleFileInput($event.target.files)"> -->
-                            <input type="file" #imgae accept="image/* " (change)='handleFileInput($any($event.target).files)' formControlName="img">
+                            <input type="file" #imgae accept="image/* " (change)='onImageChange($event)' formControlName="img">
                         </div>
                         <div class="form-group">
                             <input type="text" class="form-control mt-2" placeholder="ENTER FOOD NAME" formControlName="name">
@@ -25,6 +28,7 @@
                         <div class="form-group">
                             <button (click)="submit()" class="btn btn-primary mt-2">SUBMIT</button>
                         </div>
+
                     </div>
                 </form>
             </div>

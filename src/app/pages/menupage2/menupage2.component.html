@@ -57,15 +57,15 @@
             <div class="card-body">
                 <a class="btn btn-dark ms-4 " routerLink="/allmenu"><i class="bi bi-arrow-bar-left"></i> Back</a>
                 <div *ngIf="menuData">
-                    <img class="card-img-top" src="{{menuData[0].foodImg}}" alt="">
-                    <h2 class="mt-3 card-text text-center">{{menuData[0].foodName}}</h2>
+                    <img class="card-img-top" src="{{menuData[0].foodimg}}" alt="">
+                    <h2 class="mt-3 card-text text-center">{{menuData[0].foodname}}</h2>
                     <h3 class="text-center"><i class="bi bi-heart-fill" style="color: red;"></i></h3>
-                    <p class="text-center card-text">{{menuData[0].foodDetails}}</p>
+                    <p class="text-center card-text">{{menuData[0].fooddetails}}</p>
                     <h4 class="text-center">
                         <ngb-rating class="text-center" [max]="5" [(rate)]="currentRating"></ngb-rating>
                     </h4>
                     <h4 class="text-center card-text">Rating: {{currentRating}}</h4>
-                    <p style="font-size: 50px;" class="text-center">{{menuData[0].foodPrice | currency:'INR'}}</p>
+                    <p style="font-size: 50px;" class="text-center">{{menuData[0].foodprice | currency:'INR'}}</p>
                 </div>
             </div>
         </div>
@@ -81,24 +81,27 @@
                     <div class="form-group">
                         <label for="" class="text">Username</label>
                         <input type="text" placeholder="ENTER YOUR USERNAME" class="card-text form-control" formControlName="username">
-                        <span class="card-text form-control" style="color:red" *ngIf="username && username.invalid && username.touched">Field Is Required</span>
+                        <!-- <span class="card-text form-control" style="color:red" *ngIf="username && username.invalid && username.touched">Field Is Required</span> -->
                         <label for="" class="text">Full Name</label>
                         <input type="text" placeholder="ENTER YOUR NAME" class="card-text form-control" formControlName="fullname">
-                        <span class="card-text form-control" style="color:red" *ngIf="fullname && fullname.invalid && fullname.touched">Field Is Required</span>
+                        <!-- <span class="card-text form-control" style="color:red" *ngIf="fullname && fullname.invalid && fullname.touched">Field Is Required</span> -->
                         <label for="" class="text">Email</label>
                         <input type="email" placeholder="ENTER YOUR EMAIL" class="card-text form-control" formControlName="email">
-                        <span class="card-text form-control" style="color:red" *ngIf="email && email.invalid && email.touched">Field Is Required</span>
+                        <!-- <span class="card-text form-control" style="color:red" *ngIf="email && email.invalid && email.touched">Field Is Required</span> -->
                         <label for="" class="text">Mobile No.</label>
                         <input type="text" placeholder="ENTER YOUR MOBILE NO" class="form-control" formControlName="mobile">
-                        <span class="card-text form-control" style="color:red" *ngIf="mobile && mobile.invalid && mobile.touched">Field Is Required</span>
+                        <!-- <span class="card-text form-control" style="color:red" *ngIf="mobile && mobile.invalid && mobile.touched">Field Is Required</span> -->
                         <label for="" class="text">Type of Food</label> (veg/non-veg)
                         <input type="text" placeholder="TYPE OF FOOD" class="form-control" formControlName="typeoffood">
-                        <span class="card-text form-control" style="color:red" *ngIf="typeoffood && typeoffood.invalid && typeoffood.touched">Field Is Required</span>
+                        <!-- <span class="card-text form-control" style="color:red" *ngIf="typeoffood && typeoffood.invalid && typeoffood.touched">Field Is Required</span> -->
                         <label for="" class="text">Address</label>
                         <textarea class="form-control " name="" id="" cols="30" rows="5" formControlName="address">ENTER YOUR ADDRESS</textarea>
-                        <span class="card-text form-control" style="color:red" *ngIf="address && address.invalid && address.touched">Field Is Required</span>
-                        <h3>your payable amount {{menuData[0].foodPrice | currency:'INR'}}</h3>
-                        <button [disabled]="order.invalid" (click)="onsubmit()" class="btn btn-primary" routerLink="/order-success">Click To Continue</button>
+                        <!-- <span class="card-text form-control" style="color:red" *ngIf="address && address.invalid && address.touched">Field Is Required</span> -->
+                        <h3>your payable amount {{menuData[0].foodprice | currency:'INR'}}</h3>
+                        <h2>Payment Methos:-</h2>
+                        <button (click)="onsubmit()" class="btn btn-primary" routerLink="/order-success"><i class="bi bi-house-check-fill"></i> Case On Delivery</button>
+
+                        <button class="" (click)="onsubmit()" class="btn btn-primary" routerLink="/bank-pay"><i class="bi bi-bank2"></i> Via Bank</button>
                     </div>
 
 
