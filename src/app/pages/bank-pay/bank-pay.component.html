@@ -1,6 +1,6 @@
 <div class="container">
     <div class="row">
-        <form action="">
+        <form action="" [formGroup]="bankpay">
             <div class="row">
                 <div class=" col-md-6">
                     <div class="form-group">
@@ -11,9 +11,9 @@
                 <div class="col-md-6">
                     <div class="form-group">
                         <label for="">Select Bank :</label>
-                        <select class="form-control col-md-6">
-                        <option>SBI</option>
-                        <option>BOB</option>
+                        <select class="form-control col-md-6" formControlName="bank">
+                        <option formControlName="bank">SBI</option>
+                        <option formControlName="bank">BOB</option>
                       </select>
                     </div>
                 </div>
@@ -32,24 +32,24 @@
                 <div class=" col-md-6">
                     <div class="form-group">
                         <label for="">Enter Moblie No :</label>
-                        <input type="text" class="form-control" placeholder="ENTER YOUR MOBILE" formControlName="ifsc">
+                        <input type="text" class="form-control" placeholder="ENTER YOUR MOBILE" formControlName="mobile">
                     </div>
                 </div>
                 <div class=" col-md-6">
                     <div class="form-group">
                         <label for="">Enter Your Email :</label>
-                        <input type="text" class="form-control" placeholder="ENTER YOUR EMAIL" formControlName="ifsc">
+                        <input type="text" class="form-control" placeholder="ENTER YOUR EMAIL" formControlName="email">
                     </div>
                 </div>
                 <div class=" col-md-6">
                     <div class="form-group">
                         <label for="">Enter Remarks :</label>
-                        <input type="text" class="form-control" placeholder="ENTER Remarks" formControlName="ifsc">
+                        <input type="text" class="form-control" placeholder="ENTER Remarks" formControlName="remarks">
                     </div>
                 </div>
                 <div class="col-md-12 mt-5">
                     <div class="form-group">
-                        <button class="btn btn-primary form-control">SUBMIT</button>
+                        <button class="btn btn-primary form-control" (click)="onsubmit()" routerLink="/order-success">SUBMIT</button>
                     </div>
                 </div>
                 <div class="col-md-12 mt-2">

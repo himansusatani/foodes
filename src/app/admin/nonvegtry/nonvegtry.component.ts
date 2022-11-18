@@ -11,7 +11,7 @@ import { CallapiService } from 'src/app/services_api/callapi.service';
 export class NonvegtryComponent implements OnInit {
 
   loginForm!: FormGroup;
-  imageSrc: string = '';
+  imageSrc: string = '../../../assets/images/logo.png';
 
   constructor(private fb: FormBuilder,private reg : CallapiService,public toastr:NgToastService) { }
 

@@ -1,5 +1,5 @@
 .banner {
-    background-image: url(../../../assets/images/registerback.jpg);
+    background-image: url(../../../assets/images/contactus.jpg);
     background-position: center top;
     background-size: cover;
     height: 600px;
@@ -13,7 +13,7 @@
 }
 
 .content h1 {
-    color: black;
+    color: white;
     font-size: 50px;
     font-weight: bold;
 }

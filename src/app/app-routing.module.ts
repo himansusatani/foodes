@@ -27,6 +27,7 @@ import { AdminUpdateComponent } from './admin/admin-update/admin-update.componen
 import { BankPayComponent } from './pages/bank-pay/bank-pay.component';
 import { VegtryComponent } from './admin/vegtry/vegtry.component';
 import { NonvegtryComponent } from './admin/nonvegtry/nonvegtry.component';
+import { AdminBankComponent } from './admin/admin-bank/admin-bank.component';
 
 
 const routes: Routes = [
@@ -39,6 +40,7 @@ const routes: Routes = [
   {path:'admin-order',component:AdminOrderComponent},
   {path:'admin-vegfood',component:AdminVegfoodComponent},
   {path:'admin-update',component:AdminUpdateComponent},
+  {path:'admin-bank',component:AdminBankComponent},
   {path:'login', component:LoginComponent},
   {path:'home', canActivate:[AuthGuard],  component:HomeComponent},
   {path:'menu',canActivate:[AuthGuard], component:MenuComponent},

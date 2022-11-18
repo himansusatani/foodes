@@ -1,0 +1,33 @@
+<div class="container-fluid">
+    <button class="btn btn-dark col-md-2" routerLink="/admin-main"><i class="bi bi-arrow-bar-left"></i>  Back</button>
+    <table class="table table-bordered mt-5">
+        <thead>
+            <tr class="table-dark">
+                <th scope="col">#</th>
+                <th scope="col">username</th>
+                <th scope="col">bank</th>
+                <th scope="col">accounto</th>
+                <th scope="col">ifsc</th>
+                <th scope="col">mobile</th>
+                <th scope="col">email</th>
+                <th scope="col">remarks</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="table-secondary" *ngFor="let user of userdata">
+                <td>{{user.id}}</td>
+                <td>{{user.username}}</td>
+                <td>{{user.bankname}}</td>
+                <td>{{user.accountno}}</td>
+                <td>{{user.ifsc}}</td>
+                <td>{{user.mobile}}</td>
+                <td>{{user.email}}</td>
+                <td>{{user.remarks}}</td>
+                <td>
+                    <!-- <button class="btn btn-primary" routerLink="/admin-update" (click)="update(user.id)">Update</button> -->
+                    <!-- <button class="btn btn-danger" (click)="delete(user.id)">Delete</button> -->
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>

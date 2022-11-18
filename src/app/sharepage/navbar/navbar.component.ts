@@ -21,7 +21,7 @@ export class NavbarComponent implements OnInit {
     localStorage.removeItem('Id');
    
     // alert ("LogOut SuccessFully ............!");
-    this.toastr.success({detail:"LogOut Successfullyy....!!",duration:5000})
+    this.toastr.success({detail:"LogOut Successfullyy....!!",duration:10000})
     this.route.navigate(['/login']);
   }
 

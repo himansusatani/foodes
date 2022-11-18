@@ -9,9 +9,9 @@ import { NgToastService } from 'ng-angular-popup';
   styleUrls: ['./vegtry.component.css']
 })
 export class VegtryComponent implements OnInit {
-
+  imageurl="../../../assets/images/logo.png";
   loginForm!: FormGroup;
-  imageSrc: string = '';
+  imageSrc: string = '../../../assets/images/logo.png';
 
   constructor(private fb: FormBuilder,private reg : CallapiService,public toastr:NgToastService) { }
 

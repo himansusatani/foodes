@@ -55,7 +55,7 @@ export class CallapiService {
 
   getorderdata(id:any)
   {
-    let orderd = 'https://localhost:7284/api/MasterUserLogin/SearchUser/'+id;
+    let orderd = 'https://localhost:7284/api/MasterUserLogin/vegfood/'+id;
     return this.http.get(orderd);
   }
 
@@ -65,7 +65,11 @@ export class CallapiService {
     return this.http.get(orderd);
   }
   
-
+  bank(obj:any)
+  {  
+    return this.http.post<any>(this.baseUrl+"third/BankPay",obj)
+  }
+  
 
                               // ADMIN SIDE
 
@@ -106,5 +110,12 @@ export class CallapiService {
   Nonvegstock(obj:any)
   {
     return this.http.post<any>(this.baseUrl+"third/MasterFoodNonVeg",obj);
+  }
+
+  //get all userbank details
+  getbank()
+  {
+    let bank = (this.baseUrl+"MasterUserLogin/GetBankDetails");
+    return this.http.get(bank);
   }
 }

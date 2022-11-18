@@ -38,6 +38,7 @@ import { NgbModule } from '@ng-bootstrap/ng-bootstrap';
 import { BankPayComponent } from './pages/bank-pay/bank-pay.component';
 import { VegtryComponent } from './admin/vegtry/vegtry.component';
 import { NonvegtryComponent } from './admin/nonvegtry/nonvegtry.component';
+import { AdminBankComponent } from './admin/admin-bank/admin-bank.component';
 
  
 
@@ -77,6 +78,7 @@ import { NonvegtryComponent } from './admin/nonvegtry/nonvegtry.component';
     BankPayComponent,
     VegtryComponent,
     NonvegtryComponent,
+    AdminBankComponent,
   ],
   imports: [
     BrowserModule,
